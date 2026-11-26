@@ -146,7 +146,13 @@ Os requisitos apresentados nesta seção organizam as capacidades esperadas para
 
 \subsection{Requisitos funcionais}
 
-A Tabela~\ref{tab:requisitos_funcionais} apresenta os requisitos funcionais definidos para o DataRural. Esses requisitos descrevem as operações que a plataforma deve disponibilizar aos seus usuários, incluindo publicação, consulta, versionamento, colaboração e administração.
+A Tabela~\ref{tab:requisitos_funcionais} apresenta os requisitos funcionais definidos para o DataRural. Esses requisitos descrevem as operações que a plataforma deve disponibilizar aos seus usuários, incluindo publicação, consulta, versionamento, colaboração e administração. Para facilitar a compreensão do papel de cada requisito na plataforma, eles são apresentados a seguir em três eixos temáticos, antes de sua listagem individual.
+
+\begin{compactenum}
+    \item \textbf{Catalogação e inspeção tabular.} Dicionário de variáveis, metadados contextuais da UFRRJ e prévia de dados no navegador (RF-10, RF-18). Suporte à composição por múltiplos arquivos CSV por versão (RF-01, RF-02).
+    \item \textbf{Governança e colaboração acadêmica.} Organização em grupos e laboratórios com papéis de acesso e projetos privados em andamento (RF-03, RF-04, RF-19). Licenciamento formal obrigatório para publicação aberta (RF-09, RN-03).
+    \item \textbf{Integridade e preservação histórica.} Versionamento sequencial estrito para garantia de reprodutibilidade científica (RF-06). Exclusão exclusivamente lógica (\textit{soft delete}), impedindo a perda de dados citados (RF-08, RN-09).
+\end{compactenum}
 
 \begin{longtable}{p{0.15\textwidth}p{0.75\textwidth}}
 \caption{Requisitos funcionais do DataRural: operações previstas para publicação, consulta e gestão de datasets, colaboração entre usuários e administração da plataforma.}\label{tab:requisitos_funcionais}\\
