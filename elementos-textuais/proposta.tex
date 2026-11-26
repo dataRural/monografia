@@ -10,7 +10,7 @@ O DataRural parte de referências conhecidas no ecossistema de dados, como Kaggl
 
 \section{Trabalhos relacionados}
 
-Antes da definição das funcionalidades do DataRural, foram observadas plataformas voltadas ao compartilhamento, à preservação ou à exploração de dados. A análise a seguir combina estudos publicados e observação das interfaces, distinguindo as contribuições da literatura dos elementos visíveis nas capturas de tela. Kaggle, Zenodo e Figshare são discutidos como referências para a concepção do projeto, e não como soluções submetidas a uma avaliação experimental neste trabalho.
+Antes da definição das funcionalidades do DataRural, foram observadas plataformas voltadas ao compartilhamento, à preservação ou à exploração de dados. A análise a seguir combina estudos publicados e observação das interfaces, distinguindo as contribuições da literatura dos elementos visíveis nas capturas de tela. Kaggle, Zenodo, Figshare e Dataverse são discutidos como referências para a concepção do projeto, e não como soluções submetidas a uma avaliação experimental neste trabalho.
 
 \subsection{Kaggle}
 
@@ -59,6 +59,22 @@ A \reffigure{fig:figshare_interface} apresenta uma captura da página inicial do
 \FloatBarrier
 
 A indicação de soluções institucionais na própria página reforça que o atendimento a universidades não é uma característica exclusiva do DataRural. A contribuição pretendida neste trabalho está na concepção de uma aplicação própria para a UFRRJ, com metadados, organização de grupos e regras de acesso definidos para o contexto do projeto. Assim, o Figshare serve como referência para a divulgação de produtos acadêmicos, enquanto o DataRural explora a articulação dessas práticas com as necessidades locais de gestão e colaboração.
+
+\subsection{Dataverse}
+
+O Dataverse é uma aplicação web de código aberto desenvolvida pelo Institute for Quantitative Social Science (IQSS), da Universidade Harvard, em colaboração com uma comunidade internacional de desenvolvedores e instituições, para o compartilhamento, a preservação e a citação de dados de pesquisa. \citeonline{crosas2011dataverse} apresenta o projeto como uma infraestrutura que permite a instituições hospedar arquivos virtuais chamados \textit{dataverses}, destinados a pesquisadores, grupos de pesquisa ou periódicos. Na estrutura atual da plataforma, esses arquivos virtuais são denominados \textit{Dataverse collections} e podem reunir datasets com metadados descritivos, arquivos de dados e documentação. A plataforma oferece suporte à atribuição de identificadores persistentes, como DOI, e à geração de citações formais para datasets publicados, além de utilizar esquemas de metadados padronizados que favorecem a localização, a interoperabilidade e a reutilização dos conjuntos de dados. Para o DataRural, essa referência reforça a importância de tratar o dataset como um objeto documentado e citável dentro de uma estrutura institucional.
+
+A \reffigure{fig:dataverse_interface} apresenta a página inicial do projeto Dataverse\footnote{Disponível em: \url{https://dataverse.org/}. Acesso em: 26 nov. 2026.}. A interface destaca a proposta de compartilhar dados para o avanço da pesquisa e apresenta os eixos centrais da plataforma: compartilhamento, preservação, citação e descoberta. A navegação superior reúne recursos relacionados à comunidade, aos casos de uso, à documentação e ao software, evidenciando o caráter aberto e colaborativo do projeto.
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=\textwidth,height=0.60\textheight,keepaspectratio]{imagens/dataverse_img.jpg}
+    \caption{Página inicial do projeto Dataverse, com destaque para o compartilhamento de dados de pesquisa e os eixos de compartilhamento, preservação, citação e descoberta.}
+    \label{fig:dataverse_interface}
+\end{figure}
+\FloatBarrier
+
+O Dataverse distingue-se das demais plataformas discutidas por oferecer um software instalável que permite a cada instituição manter sua própria instância, com possibilidade de configurar metadados, permissões de acesso e identidade visual. Essa característica aproxima-o do objetivo do DataRural, que também propõe uma solução própria para a UFRRJ. A diferença reside no escopo e na complexidade: enquanto o Dataverse oferece uma infraestrutura de propósito geral, com suporte a múltiplos formatos de arquivos, metadados disciplinares e padrões de interoperabilidade, o DataRural concentra-se em um recorte mais específico, voltado à publicação de datasets em CSV, com metadados, versionamento e colaboração por grupos definidos para o contexto institucional do projeto.
 
 \section{Visão geral do sistema}
 
